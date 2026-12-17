@@ -23,9 +23,10 @@ Custom Plug-In Support on), or into `Melodee/Plugins` for Melodee.
 
 ## Status
 
-The pitch detection is tested natively with synthetic tones (E2, A2, G3 and E4 read as in tune; a
-note 20 cents flat reads `-20 flat`). It has **not yet been tested on MPC hardware**, so whether the
-host redraws the Note, Tune and Freq text while you play is unconfirmed. Reports are welcome.
+Tested on an MPC Sample running Melodee firmware. It should work on other firmwares as well (the stock
+MPC Sample firmware 1.4+ as a Knob FX, and other MPCs on MPC OS 3.10.1+), but those have not been tested.
+The pitch detection was also checked natively with synthetic tones (E2, A2, G3 and E4 read as in tune; a
+note 20 cents flat reads `-20 flat`). Reports are welcome.
 
 ## Build
 
