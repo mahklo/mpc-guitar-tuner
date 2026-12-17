@@ -1,0 +1,28 @@
+{
+  "name": "Guitar Tuner",
+  "manufacturer": "Kham Ornta",
+  "version": "1.0.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "GtTn",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "G Tuner",
+  "knobs": [
+    { "parameter": 1, "label": "Note" },
+    { "parameter": 2, "label": "Tune" },
+    { "parameter": 3, "label": "Freq" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 0, "label": "A4 Ref" },
+    { "parameter": 4, "label": "Mute" }
+  ],
+  "file32": "VST/guitar-tuner-arm32.so",
+  "file64": "VST/guitar-tuner-arm64.so",
+  "description": "Guitar Tuner: pass-through effect that reads the pitch of its input. Note, cents and frequency are shown as parameter values.",
+  "author": "Kham Ornta",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "TUNER",
+      "controls": [
+        { "param": "Note",      "widget": "knob" },
+        { "param": "Tune",      "widget": "knob" },
+        { "param": "Freq",      "widget": "knob" },
+        { "param": "A4 Ref",    "widget": "knob" },
+        { "param": "Mute",      "widget": "knob" }
+      ]
+    }
+  ],
+  "style": { "background": "ff1e1d1e", "accent": "ff3ddc84", "text": "ffffffff", "muted": "ff6a6a6c" }
+}
